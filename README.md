@@ -1,1 +1,1 @@
-Redirects to https://iac.hms.harvard.edu/simon/
+Redirects to https://imaging.epfl.ch/people/simon-noerrelykke/
